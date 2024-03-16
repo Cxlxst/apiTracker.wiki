@@ -1,4 +1,4 @@
-## Challenge Web : API tracker de statistiques ingame
+## API tracker de statistiques ingame
 
 
 ### Consigne
