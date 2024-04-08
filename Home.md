@@ -11,3 +11,6 @@ Réaliser un projet et mettre en place un appel à API Plateform à l’aide des
 
 ### Notes
 Si une modification ne marche pas, vérifier dans le /api comment est nommé la variable, "users" ou "userss" et modifier en fonction le appelApi.js
+
+Pour les utilisateurs **mac** il faut effectuer une modification dans le .env en ajoutant le mot de passe **`root`** et adapter le port SQL.
+`DATABASE_URL="mysql://root:root@127.0.0.1:8889/tilt"`
