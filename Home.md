@@ -6,8 +6,13 @@ Réaliser un projet et mettre en place un appel à API Plateform à l’aide des
 
 ### Installation du projet
 1. Cloner le repository
-2. Se placer sur la branch preprod (git checkout preprod)
+2. Se placer sur la branch preprod `git checkout preprod`
 3. Installer la BDD (.sql) sur PhpMyAdmin, la table est nommée "tilt"
+
+## Fonctionnement
+_Prenez en compte votre port_
+1. Lancer le projet via `php -S 127.0.0.1:8080 -t public`
+2. Se rendre sur l'URL http://127.0.0.1:8080/recherche
 
 ### Notes
 Si une modification ne marche pas, vérifier dans le /api comment est nommé la variable, "users" ou "userss" et modifier en fonction le appelApi.js
